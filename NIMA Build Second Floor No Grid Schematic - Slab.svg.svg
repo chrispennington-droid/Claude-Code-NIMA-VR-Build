@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_21_copy" data-name="Layer 21 copy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3929.2116 2669.29785">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #662d91;
+        stroke-miterlimit: 10;
+        stroke-width: 6px;
+      }
+
+      .cls-2 {
+        fill: #231f20;
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+        font-size: 174.83774px;
+      }
+
+      .cls-3 {
+        letter-spacing: -.017em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.006em;
+      }
+
+      .cls-5 {
+        fill: #e59cc4;
+      }
+
+      .cls-6 {
+        letter-spacing: .006em;
+      }
+    </style>
+  </defs>
+  <text class="cls-2" transform="translate(868.74016 748.1144)"><tspan class="cls-6" x="0" y="0">S</tspan><tspan x="87.24316" y="0">e</tspan><tspan class="cls-4" x="174.83496" y="0">c</tspan><tspan x="252.11328" y="0">ond</tspan><tspan class="cls-3" x="0" y="209.80518">F</tspan><tspan x="82.17383" y="209.80518">loor</tspan><tspan x="0" y="419.61035">Slab</tspan></text>
+  <rect class="cls-1" x="967.42103" y="269.45411" width="2363.69078" height="2363.69078"/>
+  <rect class="cls-1" x="1290.23103" y="596.46396" width="1718.1966" height="1718.1966"/>
+  <path class="cls-5" d="M1889.51717,1320.39219l-14.24465,81.80087-265.33363,36.96071-230.41565,28.94727v171.64551l253.84143,39.45807-7.2583,39.09766,184.9375,33.10565-9.31689,57.2829,54.46265,9.55713,43.75073-249.31976h32.22192l45.50098-261.31995-88.14608,12.78395ZM1851.82354,1507.4753l-232.39233.00037-8.64136-62.77075,243.50195-33.50122,6.34741,45.84363-8.81567,50.42798Z"/>
+</svg>

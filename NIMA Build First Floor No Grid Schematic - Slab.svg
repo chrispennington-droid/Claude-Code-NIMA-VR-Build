@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_21" data-name="Layer 21" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3929.2116 2669.29785">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #662d91;
+        stroke-miterlimit: 10;
+        stroke-width: 6px;
+      }
+
+      .cls-2 {
+        fill: #231f20;
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+        font-size: 174.83774px;
+      }
+
+      .cls-3 {
+        letter-spacing: -.017em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.02598em;
+      }
+
+      .cls-5 {
+        fill: #7c2a66;
+      }
+    </style>
+  </defs>
+  <path class="cls-5" d="M2383.7094,876.85506l-60.13184-10.54065-4.67651,18.45264-344.62219-60.98242c-13.31543,78.57068-77.47864,474.22119-80.87756,495.18286l-3.73047.50281-14.39832,82.72278-265.33362,36.96069-230.41565,28.94727v171.64551l253.84143,39.45807-7.2583,39.09766,184.9375,33.10565-9.31689,57.2829,54.46265,9.55713.0481-.27393,350.81323,61.56085c1.08228-.68018,176.65845-1002.67981,176.65845-1002.67981Z"/>
+  <text class="cls-2" transform="translate(868.74016 748.1144)"><tspan class="cls-4" x="0" y="0">F</tspan><tspan x="80.60254" y="0">irst</tspan><tspan class="cls-3" x="0" y="209.80518">F</tspan><tspan x="82.17383" y="209.80518">loor</tspan><tspan x="0" y="419.61035">Slab</tspan></text>
+  <rect class="cls-1" x="967.42103" y="269.45411" width="2363.69078" height="2363.69078"/>
+  <rect class="cls-1" x="1290.23103" y="596.46396" width="1718.1966" height="1718.1966"/>
+</svg>
