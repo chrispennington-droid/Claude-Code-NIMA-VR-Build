@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender build outputs (generated locally)
+NIMA_Phase2_Interior_Blockout_fresh.blend
+NIMA_Phase2_Interior_Blockout_fresh.blend1
+NIMA_Phase2_Interior_Blockout_fresh.fbx
+nima_blender_build_report_fresh.txt
